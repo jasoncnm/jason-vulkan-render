@@ -7,6 +7,9 @@
    ======================================================================== */
 #include "application.h"
 
+
+#include "tiny_gltf_v3.h"
+
 #define STB_IMAGE_IMPLEMENTATION
 #include "stb_image.h"
 
@@ -21,6 +24,8 @@
 
 #include "imgui_setup.cpp"
 #include "vulkan_backend.cpp"
+
+#include "assets_loader.h"
 
 /*
 TODO: Things that I can do
